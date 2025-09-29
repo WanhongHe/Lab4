@@ -1,0 +1,40 @@
+Number 1 is: 959
+Number 2 is: 333
+Number 3 is: 165
+
+NUMBER BAR CHART
+Number 1: *********
+Number 2: ***
+Number 3: *
+Number 1 is: 214
+Number 2 is: 933
+Number 3 is: 656
+
+NUMBER BAR CHART
+Number 1: **
+Number 2: *********
+Number 3: ******
+Number 1 is: 993
+Number 2 is: 335
+Number 3 is: 974
+
+NUMBER BAR CHART
+Number 1: *********
+Number 2: ***
+Number 3: *********
+Number 1 is: 230
+Number 2 is 47
+Number 3 is: 527
+
+NUMBER BAR CHART
+Number 1: **
+Number 2: <100 no stars
+Number 3: *****
+Number 1 is: 757
+Number 2 is: 776
+Number 3 is: 130
+
+NUMBER BAR CHART
+Number 1: *******
+Number 2: *******
+Number 3: *

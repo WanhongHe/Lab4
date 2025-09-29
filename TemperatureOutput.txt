@@ -1,0 +1,10 @@
+Enter a number and C or F (e.g. 100 F): 100 V
+Enter C or F: F
+37.8 C
+Enter yes to calculate another temp (anything else to quit): yes
+Enter a number and C or F (e.g. 100 F): 212 F
+100.0 C
+Enter yes to calculate another temp (anything else to quit): yes
+Enter a number and C or F (e.g. 100 F): 0 C
+32.0 F
+Enter yes to calculate another temp (anything else to quit): no
